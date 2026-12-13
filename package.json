@@ -1,0 +1,56 @@
+{
+  "name": "playwright-heal-fast",
+  "version": "0.1.0",
+  "description": "Drop-in Playwright test fixture that heals broken locators deterministically in <15ms with optional local LLM fallback.",
+  "license": "Apache-2.0",
+  "author": "Amit Kumar Gupta",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yoursamitgupta/playwright-heal-fast.git"
+  },
+  "keywords": [
+    "playwright",
+    "self-healing",
+    "locator",
+    "sdet",
+    "testing",
+    "flaky-tests"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "ARCHITECTURE.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "demo": "npm run build && node dist/src/demo.js",
+    "bench": "npm run build && node dist/benchmarks/run_bench.js",
+    "clean": "rm -rf dist"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.40.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

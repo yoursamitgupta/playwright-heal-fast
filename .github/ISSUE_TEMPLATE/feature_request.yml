@@ -1,0 +1,31 @@
+name: Feature / Enhancement Request
+description: Propose a new feature, Playwright adapter, or improvement
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Pain Point
+      description: What Playwright workflow or bottleneck are you trying to solve?
+      placeholder: e.g. When using shadow DOM / iframe locators...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Feature / API
+      description: Describe the behavior, CLI flag, or fixture option you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any workarounds you currently use?
+  - type: checkboxes
+    id: contrib
+    attributes:
+      label: Contribution
+      options:
+        - label: I would be happy to submit a PR if this design is approved

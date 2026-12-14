@@ -1,0 +1,25 @@
+name: Bug Report
+description: Report an unexpected error or regression
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command or Playwright snippet, expected vs. actual behavior.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package & Playwright Version
+      placeholder: e.g. 0.1.0 / @playwright/test 1.50.0
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      placeholder: OS, Node.js version
+  - type: markdown
+    attributes:
+      value: "Do not paste real secrets or customer PII. For security issues, see SECURITY.md."

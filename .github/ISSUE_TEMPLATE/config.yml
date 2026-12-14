@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas & Q&A (GitHub Discussions)
+    url: https://github.com/yoursamitgupta/playwright-heal-fast/discussions
+    about: Ask questions, share Playwright setups, or brainstorm new features.
+  - name: Security Vulnerability (Private)
+    url: https://github.com/yoursamitgupta/playwright-heal-fast/security/policy
+    about: Please report security issues privately, never as public issues.

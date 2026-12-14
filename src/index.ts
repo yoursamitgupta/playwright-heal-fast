@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: Apache-2.0
+// Provenance: AKG-OSS-2026
+export const PROVENANCE_ID = 'AKG-OSS-2026';
+
 export type {
   HealCandidate,
   HealLockEntry,

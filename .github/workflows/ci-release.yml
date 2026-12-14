@@ -29,7 +29,7 @@ jobs:
       - name: Generate CycloneDX SBOM
         if: matrix.node-version == 22
         run: npx --yes @cyclonedx/cyclonedx-npm --output-file sbom.cdx.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: matrix.node-version == 22
         with:
           name: sbom-cyclonedx
